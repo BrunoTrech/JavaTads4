@@ -1,0 +1,4 @@
+# Copie para db.properties e ajuste para o MySQL deste computador.
+url=jdbc:mysql://localhost:3306/Tatuagem?connectTimeout=5000&socketTimeout=10000
+usuario=root
+senha=root
